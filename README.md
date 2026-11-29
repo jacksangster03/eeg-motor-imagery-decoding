@@ -67,6 +67,11 @@ python eeg_decoding_pipeline.py
   (EEGNet / Braindecode) against this CSP baseline
 - Add a 4-class variant (both fists vs. both feet; runs 6, 10, 14)
 
-## License
+## Licence
 
-MIT
+The source code in this repository is released under the [BSD 3-Clause License](LICENSE), matching MNE-Python and scikit-learn.
+
+The EEG recordings are not included; the pipeline downloads them from PhysioNet. The committed results (`eeg_decoding_results.csv`, `eeg_decoding_summary.png`) are derived from the [EEG Motor Movement/Imagery Dataset](https://physionet.org/content/eegmmidb/1.0.0/), which is available under the Open Data Commons Attribution License v1.0. If you use the data or these results, cite:
+
+- Schalk, G., McFarland, D. J., Hinterberger, T., Birbaumer, N., and Wolpaw, J. R. (2004). BCI2000: A General-Purpose Brain-Computer Interface (BCI) System. *IEEE Transactions on Biomedical Engineering*, 51(6), 1034-1043.
+- Goldberger, A. L., et al. (2000). PhysioBank, PhysioToolkit, and PhysioNet. *Circulation*, 101(23), e215-e220.
